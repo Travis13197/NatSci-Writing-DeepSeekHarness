@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.10 — 2026-11-30
+
+- Bundled library upgraded to NatSci-Writing-skills **1.2.9.0**: 38 English and 40 Chinese reference rules, adding `discipline-registers.md` / `-zh` (AI/CS, life sciences, mathematics, physics) and `paper-writing-playbook.md` / `-zh` (six gated stages, failure taxonomy, director prompt).
+- `index.js` `LIBRARY_VERSION` 1.2.9.0; client rule index and chip counts 38/40; locale strings updated.
+
+
 ## 1.1.9 — 2026-11-30
 
 - Bundled library upgraded to NatSci-Writing-skills **1.2.8.6**: the English AI-tone reference gains the Kobak et al. biomedical-abstract measurements, the model-generation drift caveat, five sentence shapes and 12+12 prompt lists; the checker adds additive-chain, unsourced-attribution and era-filler rules.

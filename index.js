@@ -1,7 +1,7 @@
 /**
  * Host half of the NatSci writing studio bundle.
  *
- * It serves the bundled NatSci-Writing-skills 1.2.8.6 library to the model
+ * It serves the bundled NatSci-Writing-skills 1.2.9.0 library to the model
  * through one read-only tool: deliverable briefs, document templates, figure
  * starter code and the reference rules behind them, in English and Chinese.
  * Nothing is written, fetched or executed; every answer comes from the files
@@ -17,7 +17,7 @@ const packageDir = fileURLToPath(new URL('.', import.meta.url))
 const libraryDir = join(packageDir, 'library')
 
 /** Library version this bundle ships, kept in sync with the bundled SKILL.md. */
-const LIBRARY_VERSION = '1.2.8.6'
+const LIBRARY_VERSION = '1.2.9.0'
 
 /** Deliverable modes the studio recognises, in workflow order. */
 const MODES = [
@@ -104,6 +104,8 @@ const REFERENCE_NOTES = {
   'results-heading-language.md': '结果小标题语言：对象/过程/发现三分、60 字符 12 词上限、平行结构、禁隐喻与口号。',
   'ai-tone-control.md': '英文 AI 腔控制：两级词表、十种句式、段落结构、学术语境标记与正负向提示词。',
   'ai-tone-control-zh.md': '中文 AI 腔白名单：三条硬边界、十一条规则、五类翻译腔、不成立改写理由与提示词。',
+  'discipline-registers.md': '学科语域：人工智能、生命科学、数学、物理的证据单位、动词上限、定义义务与失败模式。',
+  'paper-writing-playbook.md': '论文写作剧本：六阶段门禁、失败分类与导演提示词，从主张到对抗式通读。',
   'mirror-world-case-study.md': '镜像世界假说 Perspective 的完整范例与编辑过程。',
   'seal-project.md': 'SEAL 项目专用约定与风格。',
   'seal-supplementary-figure-standard.md': 'SEAL 补充图标准与 28 图发布审核。',

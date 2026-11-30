@@ -14,7 +14,7 @@ description: >-
   defensive-writing control (press-release principle, argument selection, experiment duties)
   and measurable anti-AI-prose gates for English and Chinese drafts.
 metadata:
-  version: "1.2.8.6"
+  version: "1.2.9.0"
   updated: "2026-11-30"
   author: "Chuanyang Liu"
   system: "NatSci-Writing-skills"
@@ -450,6 +450,20 @@ English and Chinese AI tone are two catalogues, not one. Full tables: ai-tone-co
 - **Machine-checkable versus judgement.** check_prose_style.py covers the locatable subset (template contrast, tier-1 lexicon, dash and signpost colon, recap tails, translationese connectors, ordinal headings, zero-subject openings, nominalised actions, dense enumeration, rhythm metrics). Whether a paragraph argues, whether an adjective is evidenced and whether a boundary is honestly placed remain author judgement.
 - **Prompt discipline.** Write with the negative block and the positive block present before drafting, not after; use the revision prompt for cleanup, and require every change to name the rule it satisfies. A change that cannot be mapped to a rule is reverted.
 - **Adding a rule.** A new rule needs a locatable trigger, a rewrite that preserves information, and evidence that it is not human common usage. Otherwise it stays an advisory metric, never a gate.
+
+## 22. v1.2.9.0 discipline registers and the paper-writing playbook
+
+AI tone is field-specific: a sentence that is cautious in biology can be empty in mathematics and under-specified in a systems paper. Two references carry this: discipline-registers.md (evidence unit, verb ceiling, definition duty and assumed reader per field, with field-specific failure modes and before/after) and paper-writing-playbook.md (the end-to-end production order).
+
+- **Register before wording.** Fix the four contracts first: what counts as evidence, how strong a verb may be, what must be defined before use, what the reader is assumed to know. Wrong register reads generated no matter how clean the sentences are.
+- **AI/CS.** Claim, mechanism, number, attribution (ablation). Novelty by naming the delta. No capability adjective without a task, split and metric; no benchmark name as argument; no 'our contributions are threefold'.
+- **Life sciences.** Observation before mechanism; every claim with system, n and control; causal verbs earned by perturbation; the figure carries the argument. No mechanism leap from correlation, no 'significantly' without a test.
+- **Mathematics.** Definition, statement, proof; nothing used before it is defined; hypotheses stated; 'clearly' is a missing line; no promotional adjectives; no 'the remainder of this paper is organised as follows'.
+- **Physics.** Value with statistical and systematic uncertainty, fit range and convention; 'consistent with' is quantitative; simulation is labelled as simulation.
+- **Write in the playbook order.** Stage 0 claim (object, measure, condition) → Stage 1 evidence map (claim, figure, statistic, status) → Stage 2 outline and claim ladder → Stage 3 paragraph contracts per section → Stage 4 sentence pass (register, lexicon tiers, shapes) → Stage 5 assembly and format → Stage 6 twenty-item adversarial read. Each stage has one gate; do not start the next until it passes.
+- **Never cover a gap with prose.** A missing evidence row is written as a missing input, not smoothed into a sentence. An unmeasured claim becomes an adjective, which is exactly what the gates are there to catch.
+- **Failure taxonomy to check against**: section-shaped text, claim laundering, evidence inflation, citation decoration, hedge fog, template symmetry, process narration, recap prose.
+- **Director prompt.** When one model must produce the whole paper, give it the sequence explicitly (playbook section 6) rather than asking for 'a paper'.
 
 ## 19. v1.2.8.1 Results subheading language
 

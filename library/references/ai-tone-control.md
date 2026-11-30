@@ -65,6 +65,34 @@ Chinese equivalents are listed in ai-tone-control-zh.md; the same tiering applie
 - **Glue sentences**: “Building on this, we next examine …” with no object, number or mechanism. Delete or replace with the result.
 - **Bullet-ification**: an argument delivered as a list where the venue expects prose. Lists are for parameters, not for reasoning.
 
+## 3A. Additional community-documented tells
+
+These come from the audited community catalogues (Wikipedia's Signs of AI writing as summarised by the deslop checklist, ai-tells, humanise-text-skill, human-writing). Each is real in general prose; in journal prose, apply them only where the trigger is locatable.
+
+| Tell | Example | Fix |
+|---|---|---|
+| False range | “from data collection to deployment” | Name the two ends only if they are the real scope; otherwise one item |
+| Correlative overuse | “both accurate and efficient” | One predicate with its measure |
+| Equivocation seesaw | “While X is true, Y is also true” as a paragraph shape | Take a position; put the counter-case where it belongs |
+| Treadmill | A sentence that restates the previous one in new words | Delete |
+| Uniform paragraph length | Every paragraph 4–5 sentences | Allowed to vary; space follows evidence |
+| Five-paragraph essay | Intro, three points, conclusion, symmetrical | Section order follows the argument (section 18) |
+| Puffery / legacy framing | “stands as a testament”, “marks a turning point” | The measured fact |
+| Generic placeholder nouns | “the company”, “the user”, “the system” with no referent | The actual object, named once |
+| Absence of specifics | No year, dataset, version or number | Add them; if unknown, mark as missing |
+
+## 3B. Signals that are not tells here — do not “fix” them
+
+De-AI-tone editing goes wrong when it repairs things that were never broken. In journal prose these are not evidence of generation, and changing them makes the text worse:
+
+- **Curly quotation marks, Oxford-comma consistency, title case, emoji.** Markup habits, not authorship evidence; journals reformat anyway.
+- **Perfect grammar and spelling.** Correctness is not a tell; deliberately introducing errors is not an edit.
+- **Sentence-length variance on its own.** Measured comparisons find no stable difference; rhythm is a target only in the loose band of section 17.
+- **Passive voice, nominalisation, long sentences.** Normal scientific register; repair only the specific nominalised action that hides a verb.
+- **“Firstly / Secondly” in a venue that uses them**, and numbered equations, theorems or steps.
+- **Repetition of a technical term.** Correct terminology beats elegant variation.
+- **A single em dash, a single colon, a single metaphor.** Cluster evidence, not single instances.
+
 ## 4. Academic-specific tells
 
 - **Methods boilerplate**: “Data were preprocessed using standard procedures.” Name the procedure, version and parameters.
