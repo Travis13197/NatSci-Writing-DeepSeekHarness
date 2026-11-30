@@ -14,8 +14,8 @@ description: >-
   defensive-writing control (press-release principle, argument selection, experiment duties)
   and measurable anti-AI-prose gates for English and Chinese drafts.
 metadata:
-  version: "1.2.8.3"
-  updated: "2026-11-26"
+  version: "1.2.8.5"
+  updated: "2026-11-30"
   author: "Chuanyang Liu"
   system: "NatSci-Writing-skills"
   language: "en"
@@ -437,6 +437,19 @@ Default target is **Nature**; Science is the second supported format. A manuscri
 - **Official templates.** python tools/fetch_journal_templates.py --list shows the publisher pages; --from-dir imports a browser download; --check verifies it. Pass --template to the builder, which keeps the official styles and clears the body. Never edit a template's styles to fit the text.
 - **Submission gate order.** Assembly -> format -> prose (section 17) -> claims and statistics -> figures -> package. All six pass before submission; a warning is not a pass until it is recorded as a deliberate decision.
 - **Honest limits.** Spec values are compiled and cross-checked but publishers change them; re-verify at submission and update the spec. The package neither bypasses publisher interstitials nor redistributes publisher templates.
+
+## 21. v1.2.8.5 AI-tone control: lexicon, shapes and prompts
+
+English and Chinese AI tone are two catalogues, not one. Full tables: ai-tone-control.md (English) and ai-tone-control-zh.md (Chinese); paste-ready prompts: assets/templates/ai-tone-prompt-pack.md.
+
+- **English, two tiers.** Tier-1 words are banned by default (delve, underscore, pivotal, robust, seamless, holistic, landscape, realm, testament, paradigm, transformative, groundbreaking, unprecedented, state-of-the-art, cutting-edge, and their kin); Tier-2 words survive only with an exact technical meaning (significant with a test, substantial with a magnitude, robust with the perturbation it resists).
+- **English, shapes.** Template contrast, escalating negation, tricolon rhythm, recap tails, meta-commentary, empty intensifiers, em-dash reveals, signpost colons, hedge stacks and nominalised actions are named, each with the affirmative rewrite.
+- **Chinese, whitelist discipline.** Eleven rules (翻案腔, dense enumeration, adjacent-sentence isomorphism, dash abuse, colon abuse, ordinal headings, idealised personification, abstraction covering existing data, punchline openers, five translationese structures, zero-subject paragraph openings) plus five translationese triggers. Only sentences that hit a listed trigger may change.
+- **Three hard boundaries.** Information is conserved (no added names, numbers, dates, quotes, causes or hedges; no deleted qualifications); structure is untouched (headings, order, paragraphs, lists, tables, citations); edits are minimal (no incidental polishing, no forced first person or short paragraphs).
+- **Do not rewrite on unsupported reasons.** Sentence-length variance, fewer particles, passive voice, nominalisation, long sentences, 首先/其次 in running text, in-clause parallelism, questions and metaphors are not AI tells; changing them makes the text worse. The Chinese reference lists the measured basis for each exclusion.
+- **Machine-checkable versus judgement.** check_prose_style.py covers the locatable subset (template contrast, tier-1 lexicon, dash and signpost colon, recap tails, translationese connectors, ordinal headings, zero-subject openings, nominalised actions, dense enumeration, rhythm metrics). Whether a paragraph argues, whether an adjective is evidenced and whether a boundary is honestly placed remain author judgement.
+- **Prompt discipline.** Write with the negative block and the positive block present before drafting, not after; use the revision prompt for cleanup, and require every change to name the rule it satisfies. A change that cannot be mapped to a rule is reverted.
+- **Adding a rule.** A new rule needs a locatable trigger, a rewrite that preserves information, and evidence that it is not human common usage. Otherwise it stays an advisory metric, never a gate.
 
 ## 19. v1.2.8.1 Results subheading language
 

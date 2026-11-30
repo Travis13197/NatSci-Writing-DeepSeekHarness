@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.8 — 2026-11-30
+
+- Bundled library upgraded to NatSci-Writing-skills **1.2.8.5**: 36 English and 38 Chinese reference rules, adding `ai-tone-control.md` and `ai-tone-control-zh.md` (two-tier English lexicon; Chinese whitelist with eleven rules and five translationese structures).
+- `assets/templates/ai-tone-prompt-pack.md` ships in both language sets.
+- `index.js` `LIBRARY_VERSION` 1.2.8.5; client rule index and chip counts 36/38; locale strings updated.
+
+
 ## 1.1.7 — 2026-11-27
 
 - Bundled library upgraded to NatSci-Writing-skills **1.2.8.3** (documentation-synchronization release; the SKILL guides and reference sets are unchanged in substance, version strings aligned).
