@@ -41,11 +41,11 @@
       "versions": [
         {
           "version": "1.1.11",
-          "publishTimestamp": 1796028718,
+          "publishTimestamp": 1796028719,
           "source": {
             "type": "git",
             "url": "https://github.com/Travis13197/NatSci-Writing-DeepSeekHarness",
-            "commit": "3c2ba5f07269ff0a2fdec8151f45994fb9b94652"
+            "commit": "e2c1468ba31e531dc83976f63e3a1b874c597c59"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5 <0.3.0-0"
