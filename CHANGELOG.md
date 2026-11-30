@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.9 — 2026-11-30
+
+- Bundled library upgraded to NatSci-Writing-skills **1.2.8.6**: the English AI-tone reference gains the Kobak et al. biomedical-abstract measurements, the model-generation drift caveat, five sentence shapes and 12+12 prompt lists; the checker adds additive-chain, unsourced-attribution and era-filler rules.
+- `index.js` `LIBRARY_VERSION` 1.2.8.6; locale and client strings aligned.
+
+
 ## 1.1.8 — 2026-11-30
 
 - Bundled library upgraded to NatSci-Writing-skills **1.2.8.5**: 36 English and 38 Chinese reference rules, adding `ai-tone-control.md` and `ai-tone-control-zh.md` (two-tier English lexicon; Chinese whitelist with eleven rules and five translationese structures).

@@ -11,6 +11,10 @@ Three tiers are used, and they are not interchangeable:
 
 Do not invent rates. If a claim has no measurement behind it, it is a judgement, and it belongs to the author, not to the checker.
 
+**The one large measurement we do have, in our own genre.** Kobak and colleagues compared 15.1 million PubMed abstracts (2010–2024) against counterfactual word-frequency expectations. In 2024, at least 13.5% of abstracts show LLM assistance (up to 40% in some sub-corpora). Excess-frequency words are dominated by a small set: *delves* (r = 28.0), *underscores* (13.8), *showcasing* (10.7); excess prevalence gaps for *potential* 0.052, *findings* 0.041, *crucial* 0.037. The ten most discriminative words are *across, additionally, comprehensive, crucial, enhancing, exhibited, insights, notably, particularly, within* (Δ = 0.134). The number of excess words grew from 190 (2021) to 454 (2024), and 66% of the excess style words are verbs. Two consequences follow: this is a *biomedical abstract* measurement, not a universal law; and the signal is a distribution shift, so a single occurrence proves nothing.
+
+**The lexicon drifts by model generation.** Wikipedia's catalogue is dated by period: 2023–mid-2024 (delve, boast, garner, intricate, interplay, landscape, meticulous, pivotal, tapestry, testament, vibrant, valuable), mid-2024–2025 (align with, bolster, crucial, emphasizing, enhance, enduring, fostering, highlighting, showcasing, underscore), 2025–2026 (leveraging, multifaceted, prioritize, foster, steadily, universally), mid-2026 onward (challenge, clearer, dependable, echoed). A 2026 manuscript stuffed with *delve* reads like a human imitating a 2023 model; **the absence of a word is not evidence of human writing**, and a synonym of an overused word is not automatically safe.
+
 ## 1. Lexicon
 
 **Tier 1 — default ban in scientific prose** (documented as overused in generated text; each has a plainer replacement):
@@ -47,6 +51,11 @@ Chinese equivalents are listed in ai-tone-control-zh.md; the same tiering applie
 | Signpost colon | “The key point is: …” | The label carries no information | Delete the label |
 | Hedge stack | “may potentially suggest” | Two modalities where one is calibrated | One calibrated modal |
 | Nominalised action | “performed an evaluation of” | Verb buried in a noun | “evaluated” |
+| Dangling -ing clause | “… , highlighting its role as a hub” | Trailing elevation with no evidence | Delete the clause; give the measurement |
+| Synonym cycling | the model, the system, the framework, the approach | Elegant variation where one term is correct | Repeat the exact term |
+| Unsourced attribution | “experts argue”, “it is widely regarded” | Authority without a citation | Name the study or delete |
+| Era filler | “in today's rapidly evolving landscape” | Zero-information opening | The year, the dataset, the number |
+| Sentence-initial additive chain | Additionally … Moreover … Furthermore … | Scaffolding instead of argument | Delete or move inside the sentence |
 
 ## 3. Paragraph and section shapes
 
@@ -70,29 +79,33 @@ Chinese equivalents are listed in ai-tone-control-zh.md; the same tiering applie
 
 **Negative prompt (paste into the system or style instruction):**
 
-1. Do not use “not X but Y”, “not only X but also Y”, “rather than”, or their variants; state the claim affirmatively.
-2. Do not use “it is important to note”, “to some extent”, “further research is needed”, or any generic disclaimer.
-3. Do not use delve, underscore, pivotal, robust, seamless, holistic, landscape, realm, testament, paradigm, transformative, groundbreaking, unprecedented, state-of-the-art, cutting-edge.
-4. Do not open with “In recent years …”, “In this study, we aim to …”, or “In this section, we will …”. Start with the question or the result.
-5. Do not end a paragraph with a sentence that restates it; end on the number, the mechanism or the consequence.
-6. Do not use the tricolon as a default rhythm; keep the item you can evidence.
-7. Do not use em dashes for reveals or signpost colons (“the key point is:”).
-8. Do not stack hedges; one calibrated modal per claim.
-9. Never invent numbers, citations, mechanisms or limitations.
-10. Do not convert a null result into a positive one by rewording.
+1. No “not X but Y”, “not only X but also Y”, “rather than”; state the claim affirmatively, and let X be a real alternative.
+2. No “it is important to note”, “to some extent”, “further research is needed”, or generic disclaimers.
+3. No delve, tapestry, testament, pivotal, intricate, showcase, boast, garner, vibrant, landscape, realm, nuanced, multifaceted, seamless, holistic, comprehensive, paradigm, transformative, groundbreaking, unprecedented, state-of-the-art, cutting-edge.
+4. No “In recent years …”, “In this study, we aim to …”, “In this article, we will …”, “In summary/Overall”; start with the question or the result.
+5. No trailing “, highlighting / underscoring / reflecting …” clauses; delete the clause and give the measurement.
+6. No sentence-initial chains of “Additionally / Moreover / Furthermore”; move the connector inside or delete it.
+7. No tricolon as default rhythm; vary list length and keep the item you can evidence.
+8. No em-dash punchlines, no signpost colons, no bulletising a causal argument.
+9. No stacked hedges (“may potentially suggest”); one calibrated modal per claim, with its source.
+10. No era filler (“in today's rapidly evolving landscape”); give the year, dataset or number.
+11. No synonym cycling for the same entity; repeat the exact technical noun.
+12. No unsourced “experts argue”, “it is widely regarded”, “studies have shown”. When a draft is generated, never invent numbers, citations, mechanisms or limitations, and never convert a null result into a positive one by rewording.
 
 **Positive prompt:**
 
-1. Every paragraph opens with its claim; the rest carries evidence (number, condition, comparator).
-2. Vary sentence length deliberately: a short verdict after a long mechanism sentence.
-3. Prefer the concrete verb: measured, ablated, predicted, compared, held out.
-4. Put the condition next to the fact it qualifies, not in a closing caveat.
-5. Name the measure and its uncertainty; one number with an interval beats three adjectives.
-6. State the boundary of the claim in the same paragraph where the claim is made.
-7. Keep terminology identical across sections; define once.
-8. Separate observation from interpretation; interpretation belongs in the discussion.
-9. Preserve the author's own phrasing where it is already specific; edit only what a rule names.
-10. When a draft is generated, rewrite sentence by sentence against rules 1–10 rather than paraphrasing globally.
+1. Anchor every claim to a number, a figure or a citation; the paragraph opens on the claim, not on a frame.
+2. Vary sentence length deliberately: a short verdict beside a long qualified mechanism sentence; allow paragraphs of two and of eight sentences.
+3. Name the mechanism, not its benefit: “the alignment step”, not “the advantage”.
+4. One claim per sentence; put the qualifier next to what it limits, not in a closing caveat.
+5. Prefer exact verbs: measured, reduced by 12%, failed to replicate, held out — over evaluative adjectives.
+6. State uncertainty once, with its source (n, interval, assumption).
+7. Prefer repeating the correct technical noun over elegant variation.
+8. Keep observation and interpretation apart; interpretation belongs in the discussion, with its own evidence.
+9. Include one limitation the data actually show, in one sentence, where it changes the reading.
+10. Match journal register: past tense for what was done, present for established fact.
+11. Preserve the author's specific phrasing; edit only what a named rule covers.
+12. Leave one sentence slightly awkward but precise rather than smooth and empty; in a generated draft, rewrite sentence by sentence instead of paraphrasing globally.
 
 ## 6. Machine-checkable versus judgement
 
@@ -104,7 +117,9 @@ Tools: python tools/check_prose_style.py --metrics and --gate (section 17); jour
 
 ## 7. Sources
 
-- Wikipedia, Signs of AI writing: https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing
+- Wikipedia, Signs of AI writing: https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing (period-dated catalogue; revision 1385842594)
+- Kobak, González-Márquez, Horvát & Lause, *Delving into LLM-assisted writing in biomedical publications through excess vocabulary*: https://arxiv.org/abs/2406.07016 ; Science Advances version https://doi.org/10.1126/sciadv.adt3813
+- Juzek & Ward, *Why Does ChatGPT "Delve" So Much?*, COLING 2025: https://aclanthology.org/2025.coling-main.426/
 - AI Smells field guide: https://github.com/williamsmithedward/pyvbaanalysis/blob/main/docs/AI-Smells-Agents-Avoid.md
 - Publisher and writing-centre guidance on AI-assisted text (Nature Portfolio, Science/AAAS, ICMJE, COPE); see ai-use-and-writing-integrity.md.
 - Chinese counterpart and its measured corpus: https://github.com/linhucong814-cyber/lieflat-less-ai-tone (see ai-tone-control-zh.md).

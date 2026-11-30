@@ -14,7 +14,7 @@ description: >-
   defensive-writing control (press-release principle, argument selection, experiment duties)
   and measurable anti-AI-prose gates for English and Chinese drafts.
 metadata:
-  version: "1.2.8.5"
+  version: "1.2.8.6"
   updated: "2026-11-30"
   author: "Chuanyang Liu"
   system: "NatSci-Writing-skills"
