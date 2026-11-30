@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.11 — 2026-11-30
+
+- Bundled library aligned to NatSci-Writing-skills **1.2.9.1** (README rewrite; references unchanged at 38 English / 40 Chinese).
+- `index.js` `LIBRARY_VERSION` 1.2.9.1; locale and client strings aligned.
+
+
 ## 1.1.10 — 2026-11-30
 
 - Bundled library upgraded to NatSci-Writing-skills **1.2.9.0**: 38 English and 40 Chinese reference rules, adding `discipline-registers.md` / `-zh` (AI/CS, life sciences, mathematics, physics) and `paper-writing-playbook.md` / `-zh` (six gated stages, failure taxonomy, director prompt).
