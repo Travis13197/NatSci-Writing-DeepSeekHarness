@@ -365,6 +365,8 @@ window.__ModuleLoader__.load({
       'discipline-registers.md',
       'paper-writing-playbook.md',
       'chinese-pos-expression-audit.md',
+      'grp-figure-production-lessons.md',
+      'panel-provenance-and-completeness.md',
       'editorial-and-submission.md',
       'innovation-and-broad-interest.md',
       'main-text-and-information-architecture.md',
