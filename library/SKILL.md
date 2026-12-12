@@ -14,7 +14,7 @@ description: >-
   defensive-writing control (press-release principle, argument selection, experiment duties)
   and measurable anti-AI-prose gates for English and Chinese drafts.
 metadata:
-  version: "1.4.0.0"
+  version: "1.5.0.0"
   updated: "2026-12-12"
   author: "Chuanyang Liu"
   system: "NatSci-Writing-skills"
@@ -479,17 +479,19 @@ AI tone is field-specific: a sentence that is cautious in biology can be empty i
 - **Failure taxonomy to check against**: section-shaped text, claim laundering, evidence inflation, citation decoration, hedge fog, template symmetry, process narration, recap prose.
 - **Director prompt.** When one model must produce the whole paper, give it the sequence explicitly (playbook section 6) rather than asking for 'a paper'.
 
-## 23. v1.3.0.0 Chinese POS-expression audit
+## 23. v1.5.0.0 Chinese expression audit by part of speech (six-lesson method)
 
-Chinese drafts carry a grammar layer that no tone rule reaches: part-of-speech misuse, verbs buried in nouns, redundant particles and preposition frames, broken clauses, collocation errors and register slips. Reference: chinese-pos-expression-audit.md (English) and chinese-pos-expression-audit-zh.md (Chinese); worksheet: pos-expression-audit-worksheet.md.
+Chinese drafts carry a layer no tone rule reaches: a reader can misread who does what, what an action reaches, which aspect an adjective claims, or what an adverb modifies. Reference: chinese-pos-expression-audit.md (English) and -zh (Chinese); worksheet: pos-expression-audit-worksheet.md. The method is a methodised six-lesson Chinese writing course, rewritten here, with the source cited.
 
-- **Three rules.** Change only what a listed trigger names; conserve every fact, number, qualifier and causal link; leave sections, paragraphs, figures and citations where they are.
-- **Seven classes, in priority order.** A POS misuse; B verb weakening (highest, most common); C particles and modifiers; D preposition frames; E clause structure; F collocation; G register. Work A to G, then run the prose gate.
-- **Verb weakening first.** 进行/作出/给予/予以/加以 + noun, abstract nouns as subjects, 有着/存在着/具有, 起到/发挥……作用, stacked 是……的: restore the verb and demote the noun to object or adjunct.
-- **Particles and frames.** Break 的 chains of three or more and premodifiers over fifteen characters; mark adverbials with 地 and complements with 得; delete 对于……来说, 在……方面, 通过……的方式, 由于……的原因 when they carry no information.
-- **Order of work.** Grammar first, then argument, then tone. Polishing tone before grammar fixes a broken sentence into something that reads more generated.
-- **Machine versus judgement.** The checker reports the locatable subset (weak-verb frames, 通过……的方式, 由于……的原因, empty verbs, colloquial words). Collocation, extended word senses, measure words and register fit stay with the author, using the worksheet.
-- **Scope.** Every Chinese deliverable, and Chinese translations of English drafts; the English reference states the same rules with Chinese examples so bilingual teams audit the same way.
+- **Five steps, in order.** State the meaning in one sentence; map the relations (predicate, subject, objects, adjectives to things, adverbs to what they modify); read the literal and the contextual sense; route the doubt to a lesson and a section; re-read the minimal repair against the original.
+- **Six lessons.** 01 four word classes and layered modifiers; 02 choice, channel, genre, audience and the unknown; 03 what/how/why - concept, task and steps, phenomenon and explanation, problem and solution, analysis to conclusion, classification and comparison, premise and cause; 04 coordination, progression, turn and the nine three-element joins; 05 concrete writing, one word in several roles, analogy and its boundary, metaphor and the reader; 06 input, complete qualifiers, connecting to the preceding text, output forcing input, selection and retrieval.
+- **Minimal repair.** If one verb fixes it, change only that verb. Every added action, intention, quantity or causal link must map back to the source; otherwise withdraw the edit.
+- **Two readings.** When two readings are both defensible, write the conditions under which each holds and ask the author which one the text supports.
+- **Confidence.** Mark each item determinate, likely or needs-context, with the reason; cite the lesson and section actually consulted.
+- **Keep what works.** List representative working collocations so they are not damaged in a later pass.
+- **Order of work.** Relations first (this section), then the defect classes (verb weakening, 的 chains, preposition frames: the checklist in the same reference), then tone (section 21), then format (section 18).
+- **Machine versus judgement.** The checker reports the locatable subset (weak-verb frames, 通过……的方式, 由于……的原因, empty verbs, colloquial words). Which reading a sentence supports, whether an analogy borrowed only a similarity, and whether a repair changed the claim stay with the author.
+- **Scope.** Every Chinese deliverable, and Chinese translations of English drafts; the English reference carries the same method so bilingual teams audit the same way.
 
 ## 24. v1.4.0.0 Peer review, response and polish
 

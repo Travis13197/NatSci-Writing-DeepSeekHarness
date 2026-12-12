@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.0 — 2026-12-12
+
+- Bundled library upgraded to NatSci-Writing-skills **1.5.0.0**: `chinese-pos-expression-audit.md` / `-zh` rebuilt on the six-lesson method (five steps, six lessons, routing table, minimal repair, confidence levels), with the seven-class defect checklist kept as a fast pass.
+- `index.js` `LIBRARY_VERSION` 1.5.0.0; locale and client strings aligned.
+
+
 ## 1.3.0 — 2026-12-12
 
 - Bundled library upgraded to NatSci-Writing-skills **1.4.0.0**: 42 English and 42 Chinese reference rules, adding `peer-review-and-response.md` / `-zh` (twelve axes, severity, reviewer sets, four-part report, 21 strategies, 8 statuses) and the `review-report.md` / `revision-task-table.md` templates (23 total).

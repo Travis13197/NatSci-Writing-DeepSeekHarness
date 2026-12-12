@@ -1,32 +1,53 @@
-# POS-expression audit worksheet
+# Chinese expression audit worksheet
 
 Manuscript: ____________  Date: ____________  Auditor: ____________
 
-Rules: references/chinese-pos-expression-audit.md. Change only what a trigger names; keep information and structure.
+Rules: references/chinese-pos-expression-audit.md (six-lesson method). Change only sentences whose doubt maps to a lesson and a relation.
 
-| # | Class | Trigger | Location (line / sentence) | Rewrite | Done |
-|---|---|---|---|---|---|
-| 1 | A POS misuse | noun in the predicate slot, adjective as object, wrong measure word | | | ☐ |
-| 2 | B Verb weakening | 进行/作出/给予/予以/加以 + noun | | | ☐ |
-| 3 | B Nominalised subject | abstract noun (实现/进行/开展) as subject | | | ☐ |
-| 4 | B Empty verbs | 有着/存在着/具有/起到/发挥 | | | ☐ |
-| 5 | C Particles | 的 chain of three or more, premodifier over 15 characters | | | ☐ |
-| 6 | C 地/得 | adverbial or complement marked with 的 | | | ☐ |
-| 7 | D Preposition frames | 对于……来说, 在……方面, 通过……的方式, 由于……的原因 | | | ☐ |
-| 8 | E Clause structure | passive overuse, missing subject or object, inverted order | | | ☐ |
-| 9 | F Collocation | verb-object, modifier-head, measure word | | | ☐ |
-| 10 | G Register | colloquial, coinage, hard translation, jargon | | | ☐ |
+## Step 1: the meaning
 
-## Machine pass
+One sentence: what does the author want the reader to understand? ____________
 
-~~~bash
-python tools/check_prose_style.py draft.md --gate
-~~~
+## Step 2: the relations
 
-The checker reports locatable items; collocation, extended word senses and register fit stay with this worksheet.
+| Item | Content |
+|---|---|
+| Predicate verb | |
+| Subject (including elided) | |
+| Objects (each paired to its verb) | |
+| Adjective to the thing it describes | |
+| Adverb to what it modifies | |
+
+## Steps 3-5: doubts and repairs
+
+| # | Doubt (shortest source) | Lesson / section | What the reader would get | What the author likely meant | Confidence | Minimal repair |
+|---|---|---|---|---|---|---|
+| 1 | | | | | determinate / likely / needs context | |
+| 2 | | | | | | |
+
+## Routing
+
+| Doubt | Lesson |
+|---|---|
+| subject-predicate, verb-object, modifier-head, abstract nouns, several objects under one verb | 01 four word classes |
+| stacked adverbs, scope of negation and degree, duplicated modifiers | 01 layered modifiers |
+| clear to insiders, missing for a first reader | 02 audience and the unknown |
+| phenomenon introduced by because-of, question before mechanism | 03 phenomenon and explanation |
+| personal experience as general law, correlation as cause | 03 classification, premise and cause |
+| topic sentence and branches, semicolon, more or yet | 04 coordination, progression and turn |
+| one form, several roles | 05 the same word in the sentence |
+| concrete verb with abstract object, human property on a system | 05 analogy and its boundary |
+| quotation widening scope, ellipsis leaving the subject ambiguous | 06 complete qualifiers |
+
+## Output
+
+- One overall judgement.
+- Per item: shortest source, what the reader gets, what the author meant, minimal repair.
+- **Suggest keeping**: representative working collocations.
+- **Missing information**: state what is missing.
 
 ## Before returning
 
-- Every change maps to a row above; unmapped changes are reverted.
-- Numbers, units, qualifiers and claim strength unchanged.
-- Sentences that missed a rule are word for word.
+- Every change maps to a row above.
+- Added actions, intentions, quantities and causal links map back to the source.
+- Sentences without a doubt stay word for word.
