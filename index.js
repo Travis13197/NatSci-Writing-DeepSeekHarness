@@ -1,7 +1,7 @@
 /**
  * Host half of the NatSci writing studio bundle.
  *
- * It serves the bundled NatSci-Writing-skills 1.3.0.0 library to the model
+ * It serves the bundled NatSci-Writing-skills 1.4.0.0 library to the model
  * through one read-only tool: deliverable briefs, document templates, figure
  * starter code and the reference rules behind them, in English and Chinese.
  * Nothing is written, fetched or executed; every answer comes from the files
@@ -17,7 +17,7 @@ const packageDir = fileURLToPath(new URL('.', import.meta.url))
 const libraryDir = join(packageDir, 'library')
 
 /** Library version this bundle ships, kept in sync with the bundled SKILL.md. */
-const LIBRARY_VERSION = '1.3.0.0'
+const LIBRARY_VERSION = '1.4.0.0'
 
 /** Deliverable modes the studio recognises, in workflow order. */
 const MODES = [
@@ -107,6 +107,7 @@ const REFERENCE_NOTES = {
   'discipline-registers.md': '学科语域：人工智能、生命科学、数学、物理的证据单位、动词上限、定义义务与失败模式。',
   'paper-writing-playbook.md': '论文写作剧本：六阶段门禁、失败分类与导演提示词，从主张到对抗式通读。',
   'chinese-pos-expression-audit.md': '中文词性—表达审计：七类问题、动词弱化优先、十二步流程、机检与人工分界。',
+  'peer-review-and-response.md': '同行评审与回复：十二类关注轴、严重度、审稿人配置、四段式报告、二十一种策略、八种状态。',
   'mirror-world-case-study.md': '镜像世界假说 Perspective 的完整范例与编辑过程。',
   'seal-project.md': 'SEAL 项目专用约定与风格。',
   'seal-supplementary-figure-standard.md': 'SEAL 补充图标准与 28 图发布审核。',

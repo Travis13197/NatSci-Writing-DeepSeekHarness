@@ -9,7 +9,7 @@ description: >-
   统计与报告诚信、信息架构、投稿包与端到端生产流程。内置防御性写作控制（发布会原则、
   论证取舍、实验职责）与可执行的去 AI 腔门禁，覆盖中英文稿。
 metadata:
-  version: "1.3.0.0"
+  version: "1.4.0.0"
   updated: "2026-12-12"
   author: "Chuanyang Liu"
   system: "NatSci-Writing-skills"
@@ -473,6 +473,21 @@ AI 腔是分学科的：在生物里显得谨慎的句子，在数学里可能�
 - **工作顺序。** 先语法，再论证，最后文风。反过来做，会把病句润色得更像生成的。
 - **机检与人工。** 检查器报告可定位子集（弱动词框架、通过……的方式、由于……的原因、万能动词、口语词）；搭配、词类活用、量词选择与语体得体仍由作者按工作表判断。
 - **适用范围。** 所有中文交付物，以及英文稿的中译；英文参考文件用同样的规则与中文例句，保证双语团队按同一口径审计。
+
+## 二十四、v1.4.0.0 同行评审、回复与润色
+
+审稿与回复是同一条流程的两端。参考文件：peer-review-and-response-zh.md；模板：review-report.md、revision-task-table.md；工具：tools/review_scaffold.py。
+
+- **十二类关注轴。** experimental-design（1,287 份 Nature PRF 中 6776 次）、figures-and-tables（6379）、claim-moderation（3824）、novelty-significance（3185）、reproducibility（2751）、writing-clarity（2513）、data-resource-quality（1153）、clinical-validity（1149）、mechanism-evidence（875）、mechanistic-vs-correlative（516）、statistical-rigor（465）、ethical-governance（83）。每条意见先命名轴，意见才可执行，也避免同一反对意见换三种说法提三遍。
+- **严重度按稿判。** major（没有它主张不成立）、minor-major（改变部分解读）、minor（呈现问题）。同一个轴在不同稿件可以是 major 或 minor；要写出是哪种，并用一个短句说明理由。
+- **按指纹配审稿人。** 湿实验机制 3；队列 + 机器学习 5；观测 + 理论 3；大规模数据 + 工具 4；综述或 Perspective 2；多方法混合 4–5。每位审稿人带角色与置信度。
+- **四段式报告。** 编辑信（决定与决定性的一两个理由）→ 审稿人（整体、主要、次要、置信度）→ 综合（共同关注点，标轴与严重度）→ 修订任务表。
+- **证据锚定。** 每条主要问题写明落在哪一节、哪张图、哪个 panel、哪句话。落不到位置的，还不是审稿意见。
+- **回复。** 二十一种策略分三组：接受并补、收缩主张、不同意或上交。选能回答反对意见的最小动作。状态：DONE、DRAFTED、TODO_TEXT、TODO_ANALYSIS、TODO_EXPERIMENT、TODO_AUTHOR_CONFIRM、NOT_FEASIBLE、PROPOSED_DISAGREEMENT。DRAFTED（只改了回复信）正是让返修被拒的状态。
+- **投前自审。** 用自己的稿跑一遍审稿人配置，写三份意见，把有敌意但称职的读者会挑的问题先修掉。
+- **润色顺序。** 论证（第十七节）→ 语法（第二十三节）→ 文风（第二十一节）→ 格式（第十八节）；每一关保留自己的门禁，润色不得改数字。
+- **审稿伦理。** 评投来的稿，不评你会写的那篇；分清“错了”与“会更好”；不以引用自己为条件；给编辑的机密意见只用于伦理、不端与利益冲突。
+- **工具。** python tools/review_scaffold.py --manuscript draft.md 输出审稿人配置与逐角色骨架；--comments review.txt 生成带轴的修订任务表。
 
 ## 十九、v1.2.8.1 Results 小标题语言
 

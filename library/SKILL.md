@@ -14,7 +14,7 @@ description: >-
   defensive-writing control (press-release principle, argument selection, experiment duties)
   and measurable anti-AI-prose gates for English and Chinese drafts.
 metadata:
-  version: "1.3.0.0"
+  version: "1.4.0.0"
   updated: "2026-12-12"
   author: "Chuanyang Liu"
   system: "NatSci-Writing-skills"
@@ -490,6 +490,21 @@ Chinese drafts carry a grammar layer that no tone rule reaches: part-of-speech m
 - **Order of work.** Grammar first, then argument, then tone. Polishing tone before grammar fixes a broken sentence into something that reads more generated.
 - **Machine versus judgement.** The checker reports the locatable subset (weak-verb frames, 通过……的方式, 由于……的原因, empty verbs, colloquial words). Collocation, extended word senses, measure words and register fit stay with the author, using the worksheet.
 - **Scope.** Every Chinese deliverable, and Chinese translations of English drafts; the English reference states the same rules with Chinese examples so bilingual teams audit the same way.
+
+## 24. v1.4.0.0 Peer review, response and polish
+
+Reviewing and answering reviews are one workflow with two ends. Reference: peer-review-and-response.md / -zh; templates: review-report.md and revision-task-table.md; tool: tools/review_scaffold.py.
+
+- **Twelve concern axes.** experimental-design (6776 hits in 1,287 Nature PRFs), figures-and-tables (6379), claim-moderation (3824), novelty-significance (3185), reproducibility (2751), writing-clarity (2513), data-resource-quality (1153), clinical-validity (1149), mechanism-evidence (875), mechanistic-vs-correlative (516), statistical-rigor (465), ethical-governance (83). Name the axis for every comment; it makes the point actionable and stops the same objection arriving three times in different words.
+- **Severity is per manuscript.** major (the claim cannot stand), minor-major (changes part of the reading), minor (presentation). The same axis can be major in one paper and minor in another; say which and why in one clause.
+- **Reviewer sets by fingerprint.** wet-lab mechanism 3; cohort + machine learning 5; observation + theory 3; large-scale data + tool 4; review or Perspective 2; mixed 4-5. Each reviewer carries a role and a confidence level.
+- **Four-part report.** Editor letter (decision and its one or two reasons) → reviewers (overall, major, minor, confidence) → synthesis (shared concerns with axis and severity) → revision task table.
+- **Evidence anchoring.** Every major point names the section, figure, panel or sentence it bites. A point that cannot be located is not yet a review point.
+- **Responding.** Twenty-one strategies in three moves: accept and add; reduce the claim; disagree or delegate. Choose the smallest move that answers the objection. Statuses: DONE, DRAFTED, TODO_TEXT, TODO_ANALYSIS, TODO_EXPERIMENT, TODO_AUTHOR_CONFIRM, NOT_FEASIBLE, PROPOSED_DISAGREEMENT. DRAFTED (changed in the letter only) is the state that gets revisions rejected.
+- **Self-review before submission.** Run the reviewer set on your own draft, write the three reviews, fix what a hostile but competent reader would find.
+- **Polish order.** Argument (section 17) → grammar (section 23) → tone (section 21) → format (section 18); each pass keeps its own gate, and no polish pass may change a number.
+- **Reviewing ethics.** Judge the submitted paper, not the paper you would have written; separate wrong from would-be-stronger; no citation coercion; confidential comments to the editor only for ethics, misconduct and conflicts.
+- **Tool.** python tools/review_scaffold.py --manuscript draft.md prints the reviewer set and a per-role scaffold; --comments review.txt builds the task table with axes assigned.
 
 ## 19. v1.2.8.1 Results subheading language
 
