@@ -34,7 +34,7 @@ A register is a contract about four things: **what counts as evidence**, **how s
 
 ## 2. Life sciences
 
-**Register.** Observation before mechanism. Every claim carries its system, its n and its control. Causal verbs are earned by perturbation, not by correlation. The figure does the argument; the text says what the figure shows and what it does not.
+**Register.** Observation before mechanism. For empirical comparisons, specify the system, the independent sample size and the control. Causal verbs are earned by perturbation, not by correlation. The figure does the argument; the text says what the figure shows and what it does not.
 
 **Field-specific AI-tone failures:**
 
@@ -91,7 +91,7 @@ A register is a contract about four things: **what counts as evidence**, **how s
 
 ## 5. Cross-field rules that prevent most AI tone
 
-1. **One claim per paragraph**, stated in its first sentence, with its number, system and condition.
+1. **One claim per paragraph.** Open with the relation. Support empirical comparisons with the effect size, system and conditions. For a theoretical deduction, identify the objects, assumptions and domain.
 2. **Define before use**, whether a symbol, an assay or a metric.
 3. **Verb ceiling**: use the strongest verb the evidence allows and no stronger; state uncertainty once, next to the claim.
 4. **No adjective that the data cannot carry**: elegant, powerful, novel, robust, comprehensive, unprecedented.
@@ -100,7 +100,19 @@ A register is a contract about four things: **what counts as evidence**, **how s
 7. **Limitations are one paragraph**, condition → scope → consequence (section 17).
 8. **The reader is a specialist in the field, not in your method**; never explain the field, always define the method.
 
-## 6. Sources
+## 6. Synthetic biology: switches, assembly and system design
+
+For a synthetic-biology Perspective, start with the design goal of building a biological system with a specified function. Modular parts, standard interfaces and quantitative characterisation support reusable design. State how the proposed framework addresses a specific decision across the levels actually in scope. If the authors name it **SynBioMath**, preserve that name and define its range at first use; do not infer universal coverage from the label.
+
+Follow the manuscript's objects from gene-switch states through interactions between parts to the functions of circuits and devices. Boolean logic represents discrete input–output relationships. Dynamical reachability requires initial states and update rules. ODEs describe how defined molecular quantities change with time given kinetic assumptions. Show which biological quantity connects two levels and which decision depends on it. See §13 of nature-perspective-production.md for a worked example.
+
+Do not use one expression curve as a stand-in for the field-level problem. “Response” may be retained after it is tied to a measurable quantity or state; it must not blur fluorescence, transcript abundance, protein concentration, state switching and DNA orientation. Keep scientifically supported causal predicates and necessary-condition statements when their derivation or mechanism warrants them.
+
+> **Counterexample:** “We combine Boolean networks and ODEs into SynBioMath, a unified framework for switches, circuits and systems.” This names tools and levels but gives no biological relation, scope, assumptions or design consequence.
+>
+> **Replacement scaffold:** “SynBioMath connects [defined switch state] to [part-assembly relation] within [specified circuit/system scope]. Boolean logic determines [discrete design choice]; ODEs describe [molecular quantity over time]. Under [assumptions], [mechanistic relation] implies [design consequence or falsifiable prediction] for [target decision].” Replace every bracket with an author-sourced definition or derivation. In a pure theory abstract, state this relation, its assumptions, scope and supported design decision; a single case or percentage across selected windows can illustrate an application but does not by itself define the theory's contribution.
+
+## 7. Sources
 
 - Community catalogues used for the failure modes: Wikipedia *Signs of AI writing* (revision 1385842594, November 2026, via the deslop checklist); ai-tells; humanise-text-skill; human-writing; lieflat-less-ai-tone (Chinese).
 - Field registers are drawn from the target journals' author guidelines and from the reference style of the fields themselves (NeurIPS/ACL, Nature/Cell, Annals/Inventiones, PRL); verify against the current guide at submission.

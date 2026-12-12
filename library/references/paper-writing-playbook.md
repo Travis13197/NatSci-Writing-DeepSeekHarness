@@ -4,43 +4,45 @@ This is the order of operations. Each stage produces one artefact and has one ga
 
 ## Stage 0 — the claim (one sentence)
 
-Write one sentence with three parts: the object, the measure, the condition.
+Identify the manuscript type, then write one sentence with the object, central relation or measure, and conditions. Empirical papers state the measure, comparison and conditions; pure theory papers state a defined relation, assumptions, scope and a deduction or falsifiable consequence without requiring an empirical number; hybrid papers register theoretical deductions and empirical results separately.
 
 > The residue-level readout reaches 0.91 accuracy on 34 held-out families, against 0.78 for a composition-matched baseline.
 
-If a part is missing, stop: the paper is not ready to be written. A claim without a measure becomes an adjective; a claim without a condition becomes a generalisation. Both read generated because they are unfalsifiable.
+If the object, relation/measure or conditions are missing, supply the relevant definition, derivation or evidence first. An empirical paper cannot replace measurement with an adjective; a pure theory paper needs an assessable proposition with assumptions and scope, and does not need an empirical number as its only form of falsifiability.
 
 **Gate 0**: the sentence survives the question "how would a reviewer falsify this?".
 
 ## Stage 1 — the evidence map
 
-A table with one row per claim: claim | figure/table | statistic (n, test, interval) | status (supported / not detected / superseded). Anything marked "not detected" is written as not detected.
+A table with one row per claim: claim | source (figure/table, primary source, definition or derivation) | applicable statistic/assumptions/conditions | status (measured, derived, model-dependent, hypothesis, proposed test, not detected or superseded). Empirical claims trace to values and comparisons; pure theory claims trace to definitions, assumptions, derivations, scope and possible counterexamples or tests. Report non-detection and missing inputs at their true status.
 
-**Gate 1**: no claim without a row; no row without a number.
+**Gate 1**: every claim has a row; empirical claims trace to values and comparisons, while theory claims trace to definitions, assumptions, derivations, scope and possible counterexamples or tests.
 
 ## Stage 2 — the outline
 
 Use the journal section order (section 18; Nature default). Then decide the **claim ladder**: which claim each display item carries, in the order the reader needs it. A figure that carries no claim is deleted or moved to Extended Data.
 
-**Gate 2**: every display item maps to one claim; every claim maps to one display item.
+**Gate 2.** Each display item supports an identifiable claim. The outline locates the evidence, source or derivation for each central claim.
 
 ## Stage 3 — paragraph contracts
 
 Write each section as a sequence of paragraphs with a fixed function. One function per paragraph, first sentence carries it.
 
-**Abstract (Nature, 150–200 words)**: context (one sentence) → gap (one) → what we did (one) → the strongest number (one or two) → what it changes (one). No citation, no limitation, no "here we".
+**Abstract.** Follow the target venue and article type. Start with the field problem, state the precise gap and contribution, and end with the inference. An empirical paper states the decisive comparison and result. A pure theory paper states the proposition, its assumptions and its consequence. For a field-level design proposal, name the framework and identify the biological relation, target systems and design decisions in scope. A hybrid paper distinguishes deductions from measurements. Use numbers when the evidence requires them; a single case or percentage across selected windows does not stand in for a theoretical contribution. The abstract's claim must carry through the title, main text, display items and ending. When a substantive abstract comment exposes a broken story line, follow its consequences through every affected passage under the authorized revision scope; for abstract-only authorization, log the other locations and leave them untouched. In synthetic-biology theory, distinguish comparable measurements, predictions for assembled combinations and portability across chassis or conditions. Credit existing quantitative evidence across conditions and combinations. No citation, limitation or "this paper".
 
-**Introduction (4 moves)**: the specific unresolved question → what the best existing work does and why it does not answer it → what this paper measures and how → the one result that changes the picture. Keep related work to one paragraph per family, each ending on its limitation.
+**Introduction (4 moves)**: the specific unresolved question → what the best existing work does and why it does not answer it → what this paper measures or what relation/framework it proposes, and on what basis → the result or theoretical deduction that changes the picture. Keep related work to one paragraph per family, each ending on its limitation.
 
-**Results (6 moves, in the order the evidence was actually obtained)**: existence → mechanism → diversity or generality → coverage or scale → origin or boundary condition → the failure mode. Each paragraph: question, design, observation with the number, interpretation one sentence, boundary one sentence.
+**Empirical Results.** Follow the evidence through existence, mechanism, diversity or generality, coverage or scale, origin or boundary conditions, and failure modes. Each paragraph states the question, design, quantitative observation, interpretation and boundary.
 
-**Discussion (3 moves)**: what the results mean mechanistically → where the claim stops (one paragraph, condition → scope → consequence) → what a reader can now do that they could not before. No recap of the abstract.
+**Theoretical development.** Define the objects and mechanistic relations, derive a discriminating consequence and state its domain. In a biological design paper, connect each inferential step to a biological object and a design decision.
+
+**Discussion / theoretical consequences (3 moves)**: what the empirical results or theoretical deductions mean for mechanism/design → where the claim stops (one paragraph, condition → scope → consequence) → what judgement or test a reader can make from it. Do not recap the abstract or present an outlook as an achieved capability.
 
 **Methods**: reproduce, do not narrate. Parameters, versions, thresholds, seeds, software. Past tense, passive acceptable.
 
 **Conclusion**: one paragraph, the claim at its calibrated strength, no new limitation.
 
-**Gate 3**: every paragraph's first sentence is a claim or a question, never a topic label.
+**Gate 3.** Each paragraph opens with its claim or question. For a field-level theory Perspective, apply the abstract-only reader test and whole-manuscript review in §13 of nature-perspective-production.md. Check the reader can identify the framework, its scope and the decision that follows from its central relation. Trace substantive abstract feedback through every affected location within the authorized scope; keep representation geometry separate from biological states and observables, and label theorem/corollary, hypothesis, published measurement and decision validation by status.
 
 ## Stage 4 — the sentence pass
 
@@ -70,8 +72,8 @@ python tools/check_journal_format.py build/draft.docx --journal nature
 Read once as the reviewer who wants to reject it. For each of the twenty items below, write one line. Items that fail go back to the stage that owns them.
 
 1. Is the claim in the title the claim in the abstract and the conclusion?
-2. Does the abstract's strongest number appear in a figure?
-3. Does each Results heading name a finding rather than a process?
+2. For an empirical paper, does the abstract's decisive number trace to a figure? For a pure theory paper, do its relation, assumptions, scope and deduction trace to the definitions and derivation?
+3. Does each heading name a familiar scientific object, biological process or finding? Can the reader distinguish that subject from a list of analysis steps?
 4. Is there any sentence that reports what was run rather than what was found?
 5. Does every causal verb have a perturbation behind it?
 6. Is every comparison against a baseline, with its delta?
@@ -109,7 +111,7 @@ Read once as the reviewer who wants to reject it. For each of the twenty items b
 
 When one model must produce the whole paper, give it this sequence explicitly; do not ask for "a paper".
 
-> Write in this order and stop at each gate. (1) One sentence: object, measure, condition. (2) Evidence table: claim, figure, statistic, status. (3) Outline: section order and claim ladder. (4) Paragraph contracts per section, one function per paragraph. (5) Sentence pass: field register, lexicon tiers, no template contrast or tricolon. (6) Assembly and format gates. (7) Twenty-item adversarial read. At every stage, if the evidence is missing, write "missing input" instead of prose.
+> Write in this order and stop at each gate. (1) State the object, measure or proposed relation and the conditions. (2) For each claim, identify its evidence or derivation, applicable statistics and status. (3) Outline: section order and claim ladder. (4) Paragraph contracts per section, one function per paragraph. (5) Sentence pass: field register, lexicon tiers, no template contrast or tricolon. (6) Assembly and format gates. (7) Twenty-item adversarial read. At every stage, if the evidence is missing, write "missing input" instead of prose.
 
 ## Sources
 

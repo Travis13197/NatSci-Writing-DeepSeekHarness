@@ -14,8 +14,8 @@ description: >-
   defensive-writing control (press-release principle, argument selection, experiment duties)
   and measurable anti-AI-prose gates for English and Chinese drafts.
 metadata:
-  version: "1.2.9.1"
-  updated: "2026-11-30"
+  version: "1.3.0.0"
+  updated: "2026-12-12"
   author: "Chuanyang Liu"
   system: "NatSci-Writing-skills"
   language: "en"
@@ -165,7 +165,7 @@ Agree on the mode before touching a manuscript: light polish, author-faithful ex
 ## 4. Section playbooks (summary)
 
 - **Title**: system/object + capability/action + application/consequence; 8–12 words; searchable, specific, defensible; no grant-style aims or unverified "first".
-- **Abstract**: context/problem → gap → approach → strongest result with number/comparison → consequence → bounded implication. Nature: staged summary paragraph, "Here we show" after sufficient context, ≤200 words. Science: ~125 words. Draft last; every sentence must survive deletion of the others.
+- **Abstract**: organise the disciplinary problem/gap, central contribution, evidence or derivation, and inference by manuscript type. An empirical paper gives its strongest result with number/comparison; a pure theory paper states the object, relation, assumptions, scope and supported design decision or falsifiable prediction, without treating one case or local percentage as the theory; a hybrid paper separates theoretical deduction from measurement. For research articles, Nature uses a staged summary paragraph of up to 200 words with “Here we show” after sufficient context. Science uses about 125 words. For a Perspective, follow the venue's preface or teaser format. Carry the abstract's claim through the title, main text, display items and ending. Draft last; every sentence must survive deletion of the others.
 - **Introduction**: field stake → bottleneck → prior work (what it has and has not solved) → remaining gap → present study. Three to five paragraphs; no results in detail; explicit transition from known to this paper.
 - **Results**: evidence ladder (system validation → main result → fair baseline → mechanism/ablation → application/generalization → stress test). Subsection openings state the question; observations with statistics; inference last. Every claim has comparison/ablation/stress-test evidence or is marked for follow-up.
 - **Discussion**: central advance → meaning → rival explanations → relation to closest work → specific limits → now-testable opportunity. Interpret, do not repeat Results; hedge only where needed; limitations name the actual condition.
@@ -174,6 +174,18 @@ Agree on the mode before touching a manuscript: light polish, author-faithful ex
 - **Review/Perspective**: see genre architecture; argument first, literature as evidence.
 
 Full playbooks, paper-type variants (research, methods, algorithmic, hypothesis, review), journal formats and the complete-manuscript package are in manuscript-production.md.
+
+### 4.0 Revising a theory abstract from sentence-level author comments
+
+1. Preserve the wording or order the author has endorsed, the exact spelling of the framework, and any exclusions. For an abstract-only discussion, return one clean draft. Leave the manuscript, figures and prior deliverables unchanged until the author approves a wider revision. A project's choice of three methods is not a general recipe.
+2. Separate the engineering objective, the theory that achieving it requires, and what the field currently uses. Supply the missing premise before naming models: predicting a circuit before construction requires a way to infer its function from measurements of its parts. Then state what Boolean networks describe and what concentration dynamics ODEs describe. These are examples of current practice, not the definition of the proposed theory.
+3. Explain the field-level gap through a distinction that matters: what two cellular behaviours can have the same measured value, and which prediction about the assembled system would differ? Attribute information loss to the specified simplification. Do not dismiss an entire mathematical method or reduce the scientific question to one missing measurement.
+4. Define the proposed framework before naming it. State its biological objects and central relation in language a biologist can retell without the names of the methods. Each method should act on a named quantity and supply the next inference. Replace undefined abstractions such as ‘molecular history’ or ‘downstream task’ with the timing of regulator availability, a target gene's expression or the fraction of cells reaching a specified output. Optimal transport compares distributions under a stated cost; interpreting a coupling as individual cell trajectories needs additional evidence.
+5. Translate uncertainty into a decision. The best and worst performance compatible with observations under a model are bounds. A confidence interval concerns an estimand under a sampling design; name the quantity and the validation data or statistical assumptions. Do not relabel deterministic bounds as confidence intervals. Close on the class of systems and the choice the theory supports, rather than a list of follow-up assays.
+
+For a cell-task example, use [Perspective production §13.3B](references/nature-perspective-production.md#133b-from-a-target-cell-task-to-a-testable-design-decision) to connect the target task to measured function and explain how identical time-specific summaries can conceal different same-unit success fractions.
+
+Read consecutive sentences in pairs: why does the second follow from the first? Cover the method names and restate the paper's central biological inference and its design consequence. If only a list of techniques remains, rewrite the contribution.
 
 ### 4.2 Nature section craft
 
@@ -185,7 +197,9 @@ A Perspective must change how the reader thinks. State one private editorial sen
 
 ### 4.4 Perspective production and theory manuscripts
 
-A full Perspective needs a production architecture, not only an insight. Use nature-perspective-production.md for the Nature format, the six-section archetype (tension, definitions, conceptual move, method, return, horizon), the evidence hierarchy, the full-paragraph rule, conceptual figure design, bilingual workflow, editing modes and the three-discipline review. Manuscript prose uses connected paragraphs; bullet lists stay out of the argument. Bold two or three single-sentence insights per subsection where the journal permits. Put boundaries in one dedicated paragraph, not in every paragraph. The mirror-world case study in mirror-world-case-study.md shows a worked six-section Perspective with a Box, three conceptual figures, mathematical objects and production lessons.
+A full Perspective needs a production architecture, not only an insight. Use nature-perspective-production.md for the Nature format, the six-section archetype (tension, definitions, conceptual move, method, return, horizon), the evidence hierarchy, the full-paragraph rule, conceptual figure design, bilingual workflow, editing modes and the three-discipline review. For a field-level theory Perspective, use §13 of references/nature-perspective-production.md to define the framework and identify the design decisions its deductions inform. If substantive abstract feedback exposes a broken storyline, §13.3A traces it through every affected passage within the authorized revision scope. The SynBioMath example traces the biological chain from cellular task and parts through assembly, circuit, chassis context and measured output; it distinguishes measurement comparability, assembly prediction and portability, and separates representation geometry from physical feasibility, biological organization, observables and task. Require a prespecified metric, independent quantity, baseline and failure outcome for geometry claims; keep theorem/corollary, hypothesis, published measurement and decision validation distinct. For another field, use its own objects and levels. Manuscript prose uses connected paragraphs; bullet lists stay out of the argument. Bold two or three single-sentence insights per subsection where the journal permits. Put boundaries in one dedicated paragraph, not in every paragraph. The mirror-world case study in mirror-world-case-study.md shows a worked six-section Perspective with a Box, three conceptual figures, mathematical objects and production lessons.
+
+When a theory links parts to a cell task, apply [Perspective production §13.3B](references/nature-perspective-production.md#133b-from-a-target-cell-task-to-a-testable-design-decision) to define state interfaces and virtual-part queries, connect forward explanation to design search, and specify evidence endpoints and assay-budget comparisons.
 
 ### 4.1 Main-text discipline and information architecture
 
@@ -348,8 +362,8 @@ column is last. Header legend, panel title and letter bboxes must remain separat
 - Chinese and English align paragraph by paragraph; bolding represents actual changes.
 - Closing paragraph names a specific scientific consequence, not a promise.
 - Zero-tolerance style ban passes: no template contrast ("not X but Y"), defensive disclaimers, self-limiting framing, outline-like transitions or their Chinese equivalents; the prose style checker reports no ERROR hits.
-- Defensive-argument gate passes: one limitation paragraph only, no abstract or conclusion caveat, every hedge survives the deletion test, the headline claim carries a number and a condition, and check_prose_style.py --gate reports no defensive/AI marker and no out-of-band rhythm metric (sentence-length CV, recap tails, triads, nominalisation, em dashes).
-- Perspective/theory package: one thesis, six-section logic, five-level evidence ledger, full paragraphs, no lists in the argument, boundaries in one paragraph, 2–3 bold single-sentence insights per subsection, conceptual figures with legends at the end, references before periods and placeholder fields marked.
+- Defensive-argument gate passes: one limitation paragraph only, no abstract or conclusion caveat, every hedge survives the deletion test. Empirical headline claims carry a number, comparison and condition; for a pure theory claim, check the assumptions, domain and deduction. For a testable biological prediction, identify an observation that could challenge it. `check_prose_style.py --gate` reports no defensive/AI marker and no out-of-band rhythm metric (sentence-length CV, recap tails, triads, nominalisation, em dashes).
+- Perspective/theory package: one thesis, six-section logic, five-level evidence ledger, full paragraphs, no lists in the argument, boundaries in one paragraph, 2–3 bold single-sentence insights per subsection, conceptual figures with legends at the end, references before periods and placeholder fields marked. A discipline-level theory paper also names and scopes its framework, carries the abstract's argument through the full text, links mathematical relations to biological mechanisms, and gives an application outlook supported by the stated scope; one case cannot stand in for the field-level contribution.
 - Bilingual parity: identical claims, numbers, citations, certainty and emphasis; natural Chinese prose and matching academic English.
 - Text reads as a scientific argument a biologist can follow without decoding AI jargon.
 - Frontier and novelty claims have a dated search record and verified primary sources.
@@ -418,7 +432,7 @@ column is last. Header legend, panel title and letter bboxes must remain separat
 
 A manuscript fails stylistically for two reasons that look different and are cured by one decision: it argues against itself (defensive writing), or it argues nothing in particular (generated prose). Decide what the paper wins, then spend every paragraph on it. Argument-level rules: defensive-writing-and-argument-selection.md; surface patterns: writing-diagnostics.md section 3A and 4A.
 
-- **Argument selection precedes wording.** Name the one claim this paper alone can make, with its measure and its condition. If "what do we win / by how much / on what ground" has no number and no condition, the analysis is unfinished; prose cannot repair it.
+- **Select the central claim.** For an empirical comparison, state the measured quantity, comparator and conditions. For a theory paper, identify the relation that follows from the assumptions and the judgement it changes. In a hybrid paper, verify the deduction and the measurements separately.
 - **Space follows argument, not effort.** Every experiment carries one duty — existence, mechanism, regime, exclusion or value. Experiments with no duty are deleted, merged or demoted. Chronology ("we first did X, then tried Y") is banned; failed branches appear only when they exclude an alternative a reader would hold.
 - **One limitation paragraph.** At most three sentences, condition -> scope -> consequence, at the end of the discussion. Zero limitation sentences in the abstract and in the conclusion; a caveat that qualifies one result stays in that result's sentence.
 - **Deletion test for every hedge.** Remove it, then ask whether a careful reader could now be misled about what was measured. If not, delete it; if so, keep it and make it specific. Rhetorical hedging is banned; epistemic calibration is mandatory.
@@ -457,13 +471,25 @@ AI tone is field-specific: a sentence that is cautious in biology can be empty i
 
 - **Register before wording.** Fix the four contracts first: what counts as evidence, how strong a verb may be, what must be defined before use, what the reader is assumed to know. Wrong register reads generated no matter how clean the sentences are.
 - **AI/CS.** Claim, mechanism, number, attribution (ablation). Novelty by naming the delta. No capability adjective without a task, split and metric; no benchmark name as argument; no 'our contributions are threefold'.
-- **Life sciences.** Observation before mechanism; every claim with system, n and control; causal verbs earned by perturbation; the figure carries the argument. No mechanism leap from correlation, no 'significantly' without a test.
+- **Life sciences.** Observation before mechanism; every empirical comparison with its system, independent n and control; causal verbs earned by perturbation; the figure carries the argument. No mechanism leap from correlation, no 'significantly' without a test.
 - **Mathematics.** Definition, statement, proof; nothing used before it is defined; hypotheses stated; 'clearly' is a missing line; no promotional adjectives; no 'the remainder of this paper is organised as follows'.
 - **Physics.** Value with statistical and systematic uncertainty, fit range and convention; 'consistent with' is quantitative; simulation is labelled as simulation.
-- **Write in the playbook order.** Stage 0 claim (object, measure, condition) → Stage 1 evidence map (claim, figure, statistic, status) → Stage 2 outline and claim ladder → Stage 3 paragraph contracts per section → Stage 4 sentence pass (register, lexicon tiers, shapes) → Stage 5 assembly and format → Stage 6 twenty-item adversarial read. Each stage has one gate; do not start the next until it passes.
-- **Never cover a gap with prose.** A missing evidence row is written as a missing input, not smoothed into a sentence. An unmeasured claim becomes an adjective, which is exactly what the gates are there to catch.
+- **Write in the playbook order.** Stage 0 claim (object, relation or measure, conditions) → Stage 1 evidence map (claim, source or derivation, applicable statistics, status) → Stage 2 outline and claim ladder → Stage 3 paragraph contracts per section → Stage 4 sentence pass (register, lexicon tiers, shapes) → Stage 5 assembly and format → Stage 6 twenty-item adversarial read. Each stage has one gate; do not start the next until it passes.
+- **Record missing support.** For an empirical claim, identify the missing observation or comparison. For a theoretical claim, identify the missing assumption or step in the derivation. Keep open hypotheses at their stated evidence level.
 - **Failure taxonomy to check against**: section-shaped text, claim laundering, evidence inflation, citation decoration, hedge fog, template symmetry, process narration, recap prose.
 - **Director prompt.** When one model must produce the whole paper, give it the sequence explicitly (playbook section 6) rather than asking for 'a paper'.
+
+## 23. v1.3.0.0 Chinese POS-expression audit
+
+Chinese drafts carry a grammar layer that no tone rule reaches: part-of-speech misuse, verbs buried in nouns, redundant particles and preposition frames, broken clauses, collocation errors and register slips. Reference: chinese-pos-expression-audit.md (English) and chinese-pos-expression-audit-zh.md (Chinese); worksheet: pos-expression-audit-worksheet.md.
+
+- **Three rules.** Change only what a listed trigger names; conserve every fact, number, qualifier and causal link; leave sections, paragraphs, figures and citations where they are.
+- **Seven classes, in priority order.** A POS misuse; B verb weakening (highest, most common); C particles and modifiers; D preposition frames; E clause structure; F collocation; G register. Work A to G, then run the prose gate.
+- **Verb weakening first.** 进行/作出/给予/予以/加以 + noun, abstract nouns as subjects, 有着/存在着/具有, 起到/发挥……作用, stacked 是……的: restore the verb and demote the noun to object or adjunct.
+- **Particles and frames.** Break 的 chains of three or more and premodifiers over fifteen characters; mark adverbials with 地 and complements with 得; delete 对于……来说, 在……方面, 通过……的方式, 由于……的原因 when they carry no information.
+- **Order of work.** Grammar first, then argument, then tone. Polishing tone before grammar fixes a broken sentence into something that reads more generated.
+- **Machine versus judgement.** The checker reports the locatable subset (weak-verb frames, 通过……的方式, 由于……的原因, empty verbs, colloquial words). Collocation, extended word senses, measure words and register fit stay with the author, using the worksheet.
+- **Scope.** Every Chinese deliverable, and Chinese translations of English drafts; the English reference states the same rules with Chinese examples so bilingual teams audit the same way.
 
 ## 19. v1.2.8.1 Results subheading language
 
@@ -494,3 +520,11 @@ A Results section is a sequence of scientific questions, not a pipeline report. 
 - Do not start a Results section with software, parameters or an analysis inventory.
 - Results headings are complete statements or noun phrases, 40-60 characters; completeness over brevity.
 
+
+
+## Project overlay: GRP protein-state-space figures
+
+For GRP figure work, read `references/grp-figure-production-lessons.md` before plotting. It records the canonical-panel, spacing, annotation-priority and release rules distilled from the GRP figure iterations.
+
+
+For any figure rebuild, run the panel provenance table in `references/panel-provenance-and-completeness.md` before the style audit.

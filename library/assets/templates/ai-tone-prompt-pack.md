@@ -22,11 +22,11 @@ You are drafting scientific prose. Do not:
 
 ~~~text
 When drafting:
-1. open every paragraph with its claim; the rest carries evidence (number, condition, comparator);
+1. open with the claim. Support an empirical comparison with its measured value and conditions. For a theoretical deduction, give the assumptions and identify the step that yields it.
 2. vary sentence length deliberately; a short verdict after a long mechanism sentence;
 3. prefer concrete verbs: measured, ablated, predicted, compared, held out;
 4. put the condition next to the fact it qualifies, not in a closing caveat;
-5. give the measure and its uncertainty; one number with an interval beats three adjectives;
+5. when reporting a measurement, give the value and its uncertainty.
 6. state the boundary of the claim in the paragraph where the claim is made;
 7. keep terminology identical across sections; define once;
 8. separate observation from interpretation; interpretation belongs in the discussion;

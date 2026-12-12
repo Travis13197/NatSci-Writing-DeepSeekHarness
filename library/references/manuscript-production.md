@@ -1,6 +1,6 @@
 # Manuscript production: complete drafts, revisions and formatting
 
-Version 1.1.0; updated 2026-11-23. Read when the task is to produce a complete manuscript or section, rebuild a paper's architecture, convert/format a manuscript, or prepare a submission package. This file integrates the nature-skills writing system with the corpus-calibrated standards in SKILL.md.
+Version 1.2.9.4 (2026-12-02). Read when the task is to produce a complete manuscript or section, rebuild a paper's architecture, convert/format a manuscript, or prepare a submission package. This file integrates the nature-skills writing system with the corpus-calibrated standards in SKILL.md.
 
 ## 1. Deliverable modes and routing
 
@@ -65,7 +65,7 @@ Nature summary paragraph internal logic (use when drafting or rebuilding a Natur
 6. 1–2 sentences broader context, anchored in the evidence.
 7. Optional 2–3 sentences wider perspective; total may reach ~250–300 words only when the journal allows.
 
-Default abstract movement for other venues: context/problem → why current routes fall short → what this paper introduces → strongest result with number/comparison → mechanism or consequence → bounded implication. The abstract is a mini-paper, drafted last and revised most.
+For empirical research at other venues, build from the problem and gap to the approach, the main result with its number and comparator, then the implication. For a discipline-level theory Perspective, state what existing approaches explain, what relation remains to be formalised, and how that relation would change a decision under the stated assumptions. Use §13 of nature-perspective-production.md for the worked example and full-text review. Draft the abstract last.
 
 ### Introduction
 Controlled funnel: field stake → bottleneck in existing practice → prior work and what it has/has not solved → remaining capability gap → present study as the direct response. Four paragraphs is typical. Explain the transition from "what is known" to "what this paper does" explicitly. Cite to position, not to demonstrate breadth. Do not summarize results or numbers in detail; the final paragraph previews the contribution and approach.

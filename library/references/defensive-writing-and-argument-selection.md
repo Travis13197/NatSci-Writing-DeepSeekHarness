@@ -20,10 +20,10 @@ A paper is a press conference, not a project summary, a lab log or a self-audit.
 **2.1 Find the one thing only this paper has.** Candidate advantages: a new capability; a new problem; a new mechanism; a new regime or scale; a stricter test that existing claims fail; a cost, speed or data advantage; a trade-off that is now quantified rather than asserted. If two candidates tie, the paper has no headline — choose the one the evidence can carry alone.
 
 **2.2 The three-question test.** Answer all three in one sentence each, without adjectives:
-1. What do we win — the specific relation, not the topic.
-2. By how much, on what measure, against what comparator.
+1. What does the paper establish — the specific relation, not the topic.
+2. Empirical paper: by how much, on what measure, against what comparator. Pure theory paper: what relation or deduction follows from which definitions and assumptions, and what counterexample or test could challenge it.
 3. On what ground does it hold — the condition, system or regime where the claim is earned.
-If question 2 has no number and question 3 has no condition, the paper is not ready to be written; it is ready to be run.
+For a quantitative empirical comparison, identify the measure, comparator and conditions. A pure theory claim need not carry a headline empirical number; its definitions, assumptions, scope and consequence must be inspectable.
 
 **2.3 Choose the battlefield.** You are not obliged to enter a contest you cannot win. A metric where you lose is not automatically the main metric: re-choose the task definition, the evaluation dimension, the operating regime, the constraint set or the comparison frame that reflects what the work actually establishes — **then say which game you won.** This is selection, not spin: the new frame must be defensible on its own terms, and the old frame must not be hidden if a reader would reasonably apply it.
 
@@ -51,9 +51,9 @@ An experiment with no duty is deleted, demoted to Extended Data, or merged. An e
 
 | Section | Defensive failure | Control |
 |---|---|---|
-| Title / abstract | Caveat creep: "a preliminary exploration of …" | Zero limitation sentences. First five sentences carry problem, gap, approach, headline number. |
+| Title / abstract | Caveat creep: "a preliminary exploration of …" | Zero limitation sentences. State problem, gap and approach; empirical papers carry the decisive number, while pure theory papers state the relation/deduction, assumptions and scope. |
 | Introduction | Pre-emptive concession paragraph ("although our approach has limitations …") before the contribution is established | No caveat before the first statement of what this paper does. |
-| Results | Claims without number, condition or comparator; "it is interesting to note that …" | Every subsection opens with the claim it establishes; each claim carries its measure. |
+| Results / theoretical development | Claims without evidence, conditions or scope; "it is interesting to note that …" | Every subsection opens with its empirical finding or theoretical deduction; pair empirical claims with measures and comparators, and theory claims with assumptions and scope. |
 | Discussion | Limitation wall: 8–12 sentences of self-audit scattered across three paragraphs | **One** limitation paragraph, ≤3 sentences, each in the form condition → scope → consequence. Other caveats are folded into the results sentence they qualify. |
 | Conclusion | Fresh self-negation in the final paragraph | Last sentence is the takeaway. No new limitation, no "future work" paragraph as the final beat. |
 | Cover letter | Apologising for the study's scope | State the claim and why it matters now; scope is a sentence, not a confession. |
@@ -77,7 +77,7 @@ This is the boundary that keeps anti-defensive rules from becoming overclaiming.
 | "the assay cannot distinguish X from Y" | measurement limitation | keep — it bounds the claim |
 
 **Absolute prohibitions — the anti-defensive rules never license these:**
-1. No claim without evidence; no number without its measurement.
+1. Trace each claim to its evidence. Trace measured numbers to the measurement and derived numbers to the calculation and its assumptions.
 2. Never delete a limitation that changes how a result must be read — relocate and compress it, do not remove it.
 3. Never convert a negative result into a positive one by rewording; "we did not detect X" stays "we did not detect X".
 4. Never generalise from one system, one site or one condition to a class without a stated bridge.
@@ -104,7 +104,7 @@ This is the boundary that keeps anti-defensive rules from becoming overclaiming.
 4. **Caveat consolidation** — collect every apology in the document into one place; keep what qualifies a specific claim, delete the rest.
 5. **Hedge triage** — apply the deletion test sentence by sentence.
 6. **Opening and closing** — rewrite the first five abstract sentences and the last conclusion sentence as a pair; they must state the same claim.
-7. **Reader test** — give the abstract to someone who has not seen the paper; ask them to state the claim, the measure and the condition. If they cannot, the argument is still defensive.
+7. **Reader test** — give the abstract to someone who has not seen the paper; ask them to state the claim and its condition. For empirical work, include the measure and comparator; for theory, include the relation, assumptions, scope and consequence. If they cannot, the argument remains unclear.
 
 ## 8. Measured gates
 

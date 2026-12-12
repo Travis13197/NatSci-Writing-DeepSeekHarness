@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.0 — 2026-12-12
+
+- Bundled library upgraded to NatSci-Writing-skills **1.3.0.0**: 41 English and 41 Chinese reference rules, adding `chinese-pos-expression-audit.md` / `-zh` (seven classes, verb weakening first, twelve-step audit) and `pos-expression-audit-worksheet.md` (21 templates).
+- Library also carries the 1.2.9.2-1.2.9.6 theory-Perspective guidance and the two new figure references.
+- `index.js` `LIBRARY_VERSION` 1.3.0.0; client rule index and chip counts 41/41 and 21 templates; locale strings aligned.
+
+
 ## 1.1.11 — 2026-11-30
 
 - Bundled library aligned to NatSci-Writing-skills **1.2.9.1** (README rewrite; references unchanged at 38 English / 40 Chinese).

@@ -97,11 +97,11 @@ De-AI-tone editing goes wrong when it repairs things that were never broken. In 
 
 - **Methods boilerplate**: “Data were preprocessed using standard procedures.” Name the procedure, version and parameters.
 - **Introduction ritual**: “In recent years, X has attracted increasing attention.” Replace with the specific unresolved question and the measured gap.
-- **Aim sentence**: “In this study, we aim to investigate …” State what was measured and what was found.
+- **Aim sentence.** Replace “In this study, we aim to investigate …” with the contribution. An empirical abstract gives the main observation and comparison. A theory Perspective names the proposed relation, the assumptions it requires and the decision or test it informs.
 - **Novelty inflation**: “for the first time” without a search date and comparator; “to the best of our knowledge” as a shield rather than a search record.
 - **Hedged result**: “appears to suggest a trend towards improvement.” Give the estimate and interval; calibrate once, where it matters.
 - **Discussion recap**: a paragraph that restates the abstract. Replace with the mechanism, the boundary and the consequence.
-- **Conclusion promise**: “opens new avenues for future research.” End on what was established, not on what might follow.
+- **Conclusion promise.** Replace “opens new avenues for future research” with a scientific consequence. In a theory Perspective, name the application or test the argument motivates and its applicable conditions.
 
 ## 5. Prompts
 
@@ -122,7 +122,7 @@ De-AI-tone editing goes wrong when it repairs things that were never broken. In 
 
 **Positive prompt:**
 
-1. Anchor every claim to a number, a figure or a citation; the paragraph opens on the claim, not on a frame.
+1. Open the paragraph with its claim. Give the underlying measurement, figure, citation or derivation and the conditions needed to interpret it.
 2. Vary sentence length deliberately: a short verdict beside a long qualified mechanism sentence; allow paragraphs of two and of eight sentences.
 3. Name the mechanism, not its benefit: “the alignment step”, not “the advantage”.
 4. One claim per sentence; put the qualifier next to what it limits, not in a closing caveat.
